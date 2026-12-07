@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:51:15.749668+00:00",
+  "updated_at": "2026-12-07T10:43:14.754387+00:00",
   "tools": {
     "Atoll": {
       "group": "general",
@@ -10,19 +10,19 @@
         },
         "Release": {
           "status": 200,
-          "final_url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v3.0.0"
+          "final_url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v3.1.0"
         }
       },
       "github": {
-        "stars": 5384,
-        "pushed_at": "2026-11-30T00:14:30Z",
-        "updated_at": "2026-11-30T10:31:09Z",
+        "stars": 5434,
+        "pushed_at": "2026-12-07T00:13:43Z",
+        "updated_at": "2026-12-07T08:12:25Z",
         "license": "GPL-3.0",
         "archived": false,
         "latest_release": {
-          "tag": "v3.0.0",
-          "published_at": "2026-11-28T10:56:36Z",
-          "url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v3.0.0"
+          "tag": "v3.1.0",
+          "published_at": "2026-11-30T20:01:51Z",
+          "url": "https://github.com/Ebullioscopic/Atoll/releases/tag/v3.1.0"
         }
       }
     },
@@ -43,9 +43,9 @@
         }
       },
       "github": {
-        "stars": 11508,
-        "pushed_at": "2026-11-30T03:22:43Z",
-        "updated_at": "2026-11-30T10:31:59Z",
+        "stars": 11544,
+        "pushed_at": "2026-12-07T03:22:13Z",
+        "updated_at": "2026-12-07T09:14:11Z",
         "license": "GPL-3.0",
         "archived": false,
         "latest_release": {
@@ -122,8 +122,8 @@
         }
       },
       "app_store": {
-        "version": "2026.11.22",
-        "release_date": "2026-11-23",
+        "version": "2026.12.02",
+        "release_date": "2026-12-02",
         "track_url": "https://apps.apple.com/us/app/nook-x-%E6%95%88%E7%8E%87%E5%B2%9B-notch-%E7%95%AA%E8%8C%84%E9%92%9F-%E5%88%98%E6%B5%B7-todo/id6733240772?mt=12&uo=4",
         "track_name": "Nook X - 效率岛 Notch 番茄钟 刘海 Todo"
       }
@@ -203,19 +203,19 @@
         },
         "Release": {
           "status": 200,
-          "final_url": "https://github.com/wxtsky/CodeIsland/releases/tag/v1.0.41"
+          "final_url": "https://github.com/wxtsky/CodeIsland/releases/tag/v1.0.43"
         }
       },
       "github": {
-        "stars": 2606,
-        "pushed_at": "2026-10-28T13:02:00Z",
-        "updated_at": "2026-11-30T07:21:34Z",
+        "stars": 2613,
+        "pushed_at": "2026-12-03T09:06:22Z",
+        "updated_at": "2026-12-07T09:31:17Z",
         "license": "MIT",
         "archived": false,
         "latest_release": {
-          "tag": "v1.0.41",
-          "published_at": "2026-10-28T13:02:00Z",
-          "url": "https://github.com/wxtsky/CodeIsland/releases/tag/v1.0.41"
+          "tag": "v1.0.43",
+          "published_at": "2026-12-03T09:06:23Z",
+          "url": "https://github.com/wxtsky/CodeIsland/releases/tag/v1.0.43"
         }
       }
     },
@@ -232,9 +232,9 @@
         }
       },
       "github": {
-        "stars": 2111,
+        "stars": 2117,
         "pushed_at": "2026-11-19T09:44:05Z",
-        "updated_at": "2026-11-30T10:11:32Z",
+        "updated_at": "2026-12-06T17:08:53Z",
         "license": "GPL-3.0",
         "archived": false,
         "latest_release": {
@@ -257,9 +257,9 @@
         }
       },
       "github": {
-        "stars": 548,
+        "stars": 546,
         "pushed_at": "2026-10-13T07:23:54Z",
-        "updated_at": "2026-11-30T06:09:35Z",
+        "updated_at": "2026-12-06T00:13:16Z",
         "license": "NOASSERTION",
         "archived": false,
         "latest_release": {
@@ -282,7 +282,7 @@
         }
       },
       "homebrew": {
-        "version": "1.0.56",
+        "version": "1.0.57",
         "homepage": "https://vibeisland.app/",
         "token": "vibe-island"
       }
@@ -307,9 +307,9 @@
         }
       },
       "github": {
-        "stars": 2533,
+        "stars": 2530,
         "pushed_at": "2026-04-20T20:02:57Z",
-        "updated_at": "2026-11-28T09:09:47Z",
+        "updated_at": "2026-12-05T15:50:44Z",
         "license": "Apache-2.0",
         "archived": false,
         "latest_release": {
@@ -335,18 +335,7 @@
           "final_url": "https://github.com/bluedusk/xisland/releases/tag/v0.18.0"
         }
       },
-      "github": {
-        "stars": 18,
-        "pushed_at": "2026-10-30T13:40:48Z",
-        "updated_at": "2026-11-20T10:03:11Z",
-        "license": null,
-        "archived": false,
-        "latest_release": {
-          "tag": "v0.18.0",
-          "published_at": "2026-05-02T23:27:40Z",
-          "url": "https://github.com/bluedusk/xisland/releases/tag/v0.18.0"
-        }
-      }
+      "github_error": "HTTP Error 403: rate limit exceeded"
     },
     "Notchi": {
       "group": "ai_coding",
@@ -364,25 +353,14 @@
           "final_url": "https://github.com/sk-ruban/notchi/releases/download/v1.0.5/Notchi-1.0.5.dmg"
         }
       },
-      "github": {
-        "stars": 1054,
-        "pushed_at": "2026-11-30T08:07:51Z",
-        "updated_at": "2026-11-29T01:53:27Z",
-        "license": "GPL-3.0",
-        "archived": false,
-        "latest_release": {
-          "tag": "v1.3.2",
-          "published_at": "2026-11-27T09:25:56Z",
-          "url": "https://github.com/sk-ruban/notchi/releases/tag/v1.3.2"
-        }
-      }
+      "github_error": "HTTP Error 403: rate limit exceeded"
     },
     "Clautch": {
       "group": "ai_coding",
       "links": {
         "官网": {
-          "status": 404,
-          "final_url": "https://clautch.app/"
+          "status": "error",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'clautch.app'. (_ssl.c:1147)>"
         },
         "GitHub": {
           "status": 200,
@@ -393,14 +371,7 @@
           "final_url": "https://github.com/sophiie-ai/clautch/releases/tag/v0.29.0"
         }
       },
-      "github": {
-        "stars": 1,
-        "pushed_at": "2026-05-17T13:47:03Z",
-        "updated_at": "2026-09-02T04:56:20Z",
-        "license": null,
-        "archived": true,
-        "latest_release": null
-      }
+      "github_error": "HTTP Error 403: rate limit exceeded"
     },
     "NotchCode": {
       "group": "ai_coding",
